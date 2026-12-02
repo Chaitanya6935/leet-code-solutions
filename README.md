@@ -5,6 +5,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -17,5 +18,14 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/2469-convert-the-temperature/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 <!---LeetCode Topics End-->
