@@ -22,6 +22,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/2469-convert-the-temperature/) | Easy |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2652-sum-multiples](https://github.com/Chaitanya6935/leet-code-solutions/tree/main/2652-sum-multiples/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
