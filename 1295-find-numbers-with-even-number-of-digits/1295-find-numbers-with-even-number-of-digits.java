@@ -5,7 +5,7 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             num=nums[i];
             while(num!=0){
-                num=num/10;
+                num/=10;
                 count+=1;
             }
             if(count%2==0){
